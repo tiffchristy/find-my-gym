@@ -1,0 +1,26 @@
+# Core ML libraries
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.1.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Advanced ML libraries
+lightgbm>=3.3.0
+xgboost>=1.6.0
+
+# NLP libraries
+nltk>=3.7
+textblob>=0.17.0
+contractions>=0.1.0
+gensim>=4.2.0
+textstat>=0.7.0
+
+# Optional advanced libraries (uncomment if needed)
+# transformers>=4.20.0  # For BERT embeddings
+# torch>=1.12.0         # For transformer models
+# imbalanced-learn>=0.9.0  # For SMOTE and other balancing techniques
+
+# Utilities
+tqdm>=4.64.0
+joblib>=1.1.0
